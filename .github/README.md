@@ -93,7 +93,7 @@ Continuous integration runs formatting, Clippy, the Rust and TypeScript test sui
 
 **Rust** (2024 edition) · Tauri 2 · axum · tokio · rustls · rusqlite · argon2 · chacha20poly1305 · serde
 **Frontend**: Svelte 5 · TypeScript · Vite · Vitest · Testing Library · ESLint
-**Tooling**: cargo-nextest · cargo-llvm-cov · cargo-mutants · cargo-fuzz · cargo-deny · cargo-deb · Docker
+**Tooling**: cargo-nextest · cargo-llvm-cov · cargo-mutants · cargo-fuzz · cargo-deny · cargo-deb · Docker . Claude code
 
 ## Getting started
 
